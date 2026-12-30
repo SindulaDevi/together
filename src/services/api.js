@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "http://localhost:8080/api";
+const API_BASE_URL =  import.meta.env.VITE_API_BASE_URL || "http://localhost:8080/api";
 
 // Common API request function for authenticated requests
 async function taskRequest(endpoint, method = "GET", body = null) {
