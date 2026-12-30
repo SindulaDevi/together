@@ -12,10 +12,10 @@ A React + Vite personal planner prototype with tasks, calendar, reminders, a pri
 
 ## Play Zone
 
-- **Treasure Hunt:** explore a 4×4 map and find all three gems. Includes solo and same-device two-player turn-taking.
-- **Bubble Shooter:** choose a colour and shoot into a column to clear groups of three or more. Includes solo and same-device two-player scoring.
-- **Escape Room:** solve three riddles before the three-minute timer ends. Friends can cooperate by passing the device.
-- **Tic-Tac-Toe:** play against a simple computer opponent or in same-device two-player mode.
+- **Treasure Hunt:** Explore a 4×4 map and find all three gems. Includes solo and same-device two-player turn-taking.
+- **Bubble Shooter:** Choose a colour and shoot into a column to clear groups of three or more. Includes solo and same-device two-player scoring.
+- **Escape Room:** Solve three riddles before the three-minute timer ends. Friends can cooperate by passing the device.
+- **Tic-Tac-Toe:** Play against a simple computer opponent or in same-device two-player mode.
 
 Each game has an expandable How to Play guide. Online multiplayer across separate devices is not implemented yet; that requires authenticated game rooms and real-time backend communication.
 
